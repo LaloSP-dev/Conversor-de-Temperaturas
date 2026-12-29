@@ -153,6 +153,7 @@ public class Ventana extends JFrame implements ActionListener, KeyListener {
 			textF.setText("");
 			textC.setEditable(true);
 			textF.setEditable(true);
+			panelError.setVisible(false);
 
 		} else if (e.getSource() == salirBtn) {
 
