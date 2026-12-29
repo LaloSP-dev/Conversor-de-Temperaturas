@@ -33,22 +33,19 @@ La aplicación cuenta con validaciones para los valores ingresados y una interfa
   °C = (°F - 32) / 1.8
 
 ## 🛠️ Tecnologías utilizadas
-- ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- ![Java](https://img.shields.io/badge/Java-5382A1?style=for-the-badge&logo=openjdk&logoColor=white)
 - Java Swing
 
 ## 📂 Estructura del proyecto
 ```bash
 ConversorTemperaturas/
 │
-├── src/
+├── src/Grados/
 │   └── Ventana.java
 │   └── Principal.java
 │
-├── images/
+├── img/
 │   ├── ventana-principal.png
-│   ├── celsius-fahrenheit.png
-│   ├── fahrenheit-celsius.png
-│   └── validacion.png
 │
 ├── .gitignore
 └── README.md
@@ -65,7 +62,7 @@ Para ejecutar el proyecto es necesario contar con:
 ### Ejecutar el proyecto
 - Clonar el repositorio: <br>
   ```bash
-  git clone https://github.com/LaloSP-dev/Fahrenheit-Celsius.git
+  git clone https://github.com/LaloSP-dev/Conversor-de-Temperaturas.git
   ```
 - Abrir el proyecto en el IDE.
 - Ejecutar la clase que contiene el método main.
